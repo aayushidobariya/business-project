@@ -1,0 +1,68 @@
+body {
+  font-family: Arial;
+  margin: 0;
+  transition: 0.3s;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  background: black;
+  color: white;
+  padding: 15px;
+}
+
+nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+.hero {
+  text-align: center;
+  padding: 100px;
+  background: #f4f4f4;
+}
+
+.card {
+  margin: 10px;
+  padding: 20px;
+  background: lightgray;
+  display: inline-block;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.1);
+}
+
+section {
+  padding: 40px;
+  text-align: center;
+}
+
+/* Animation */
+.fade {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: 1s;
+}
+
+.fade.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Dark Mode */
+.dark {
+  background: #121212;
+  color: white;
+}
+
+.dark header {
+  background: #222;
+}
+
+.dark .card {
+  background: #333;
+}
